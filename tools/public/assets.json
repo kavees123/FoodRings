@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "release": "1.8.2",
+  "sources": {
+    "litert": {
+      "name": "litert-1.4.1.aar",
+      "url": "https://dl.google.com/dl/android/maven2/com/google/ai/edge/litert/litert/1.4.1/litert-1.4.1.aar"
+    },
+    "litert-api": {
+      "name": "litert-api-1.4.1.aar",
+      "url": "https://dl.google.com/dl/android/maven2/com/google/ai/edge/litert/litert-api/1.4.1/litert-api-1.4.1.aar"
+    },
+    "ocr": {
+      "name": "tesseract4android-4.9.0.aar",
+      "url": "https://jitpack.io/com/github/adaptech-cz/Tesseract4Android/tesseract4android/4.9.0/tesseract4android-4.9.0.aar"
+    },
+    "zxing": {
+      "name": "zxing-core-3.5.3.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/google/zxing/core/3.5.3/core-3.5.3.jar"
+    },
+    "english": {
+      "name": "eng.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata"
+    },
+    "produce": {
+      "name": "produce.tflite",
+      "url": "https://storage.googleapis.com/mediapipe-models/image_classifier/efficientnet_lite0/int8/1/efficientnet_lite0.tflite"
+    },
+    "dishes": {
+      "name": "dishes.tar.gz",
+      "url": "https://www.kaggle.com/api/v1/models/google/aiy/tfLite/vision-classifier-food-v1/1/download"
+    }
+  },
+  "runtime": [
+    {
+      "path": "app/libs/litert-1.4.1.jar",
+      "bytes": 28765,
+      "sha256": "c817a911a50d5c88f63ae6b31b131826198c96bedf72671cd32872d15a35d264",
+      "optional": false,
+      "source": "litert",
+      "member": "classes.jar"
+    },
+    {
+      "path": "app/libs/litert-api-1.4.1.jar",
+      "bytes": 21392,
+      "sha256": "fcdbe3f4eec7a8632fb4793a95b6e585f297db40701b27e6c20bbdaead21f4de",
+      "optional": false,
+      "source": "litert-api",
+      "member": "classes.jar"
+    },
+    {
+      "path": "app/libs/ocr/tesseract4android-4.9.0.jar",
+      "bytes": 49997,
+      "sha256": "5466930812c64924a3bbe02dcc7dbfa4c4ba19eed86dd2ae5ec2a666301ad1a1",
+      "optional": false,
+      "source": "ocr",
+      "member": "classes.jar"
+    },
+    {
+      "path": "app/libs/zxing-core-3.5.3.jar",
+      "bytes": 607650,
+      "sha256": "8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82",
+      "optional": false,
+      "source": "zxing"
+    },
+    {
+      "path": "app/src/main/assets/ocr/eng.traineddata",
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "optional": false,
+      "source": "english"
+    },
+    {
+      "path": "app/src/main/assets/offline/dishes.tflite",
+      "bytes": 21151551,
+      "sha256": "03dd6d9129501f97be00775d9e17b5d9ad13be730149352adb8f4ca953b7a650",
+      "optional": false,
+      "source": "dishes",
+      "model": true
+    },
+    {
+      "path": "app/src/main/assets/offline/produce.tflite",
+      "bytes": 5434517,
+      "sha256": "bc2ffe19c1118de0c0c2a9088992da5589722656e0fba81421385300a4a34b16",
+      "optional": false,
+      "source": "produce"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libfoodqwen.so",
+      "bytes": 3056504,
+      "sha256": "e8690c10d851762f935c06b764ce58fd10c842fee66ee95c23978daa6e4ab6e2",
+      "optional": true,
+      "source": null
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libjpeg.so",
+      "bytes": 251888,
+      "sha256": "0e751fcd26f2a60e8b87c2da274473c6c2a26352e5a9071033f1f88a93b39308",
+      "optional": false,
+      "source": "ocr",
+      "member": "jni/arm64-v8a/libjpeg.so"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libleptonica.so",
+      "bytes": 2878240,
+      "sha256": "00436d8562bc833a22111a1451cf46147f05aecf8a257751e127689a1ee6e3c4",
+      "optional": false,
+      "source": "ocr",
+      "member": "jni/arm64-v8a/libleptonica.so"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libpngx.so",
+      "bytes": 219880,
+      "sha256": "e70d48e405b56f1df06921c4ebbee0612140a8f2c7b0a2641fbbf6fea53eda4c",
+      "optional": false,
+      "source": "ocr",
+      "member": "jni/arm64-v8a/libpngx.so"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libtensorflowlite_jni.so",
+      "bytes": 4320528,
+      "sha256": "85b97f038170c1c3137ba5e2f70d1435cc2cda5a7b07570e2192a38a0b5bdda8",
+      "optional": false,
+      "source": "litert",
+      "member": "jni/arm64-v8a/libtensorflowlite_jni.so"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libtesseract.so",
+      "bytes": 4164360,
+      "sha256": "bce8dcca1544d9f8708ac126c1e920bfa92481509672d8472470e8c2eebcd43c",
+      "optional": false,
+      "source": "ocr",
+      "member": "jni/arm64-v8a/libtesseract.so"
+    }
+  ],
+  "private_menu_overlay": [
+    {
+      "path": "app/src/main/assets/foods.js",
+      "bytes": 2290497,
+      "sha256": "17af7f34afe8f755b2f961d800203db6eb91043f836282f012ea78228374b6eb"
+    },
+    {
+      "path": "app/src/main/assets/moremenus.js",
+      "bytes": 75832,
+      "sha256": "2b9d34aa4106b24a43fe714c57d78a68ed0bcd28d3db08499791e4c27f7d4169"
+    },
+    {
+      "path": "app/src/main/assets/scan-labels.tsv",
+      "bytes": 543287,
+      "sha256": "f0b63a12105cb0a498d816061a0ded069655fa5b44013093f049782c9cef17d8"
+    }
+  ]
+}

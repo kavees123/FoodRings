@@ -1,0 +1,23 @@
+FoodRings offline label and barcode reader
+
+Tesseract4Android 4.9.0
+Copyright (C) 2019 Adaptech s.r.o., Robert Pösel
+Copyright (C) 2011 Google Inc.
+Copyright (C) 2011 Robert Theis
+https://github.com/adaptech-cz/Tesseract4Android/tree/4.9.0
+
+Tesseract OCR 5.5.1 and the fast English trained data
+https://github.com/tesseract-ocr/tesseract
+https://github.com/tesseract-ocr/tessdata_fast
+
+ZXing core 3.5.3
+Copyright ZXing authors
+https://github.com/zxing/zxing
+
+The projects above use the Apache License, Version 2.0.
+The distribution contains the license in assets/apache-2.txt.
+
+Tesseract4Android includes Leptonica 1.85.0, libjpeg 9f and libpng 1.6.48.
+This software is based in part on the work of the Independent JPEG Group.
+See Leptonica-LICENSE.txt, jpeg-LICENSE.txt and libpng-LICENSE.txt in
+assets/ocr for copyright and license information.

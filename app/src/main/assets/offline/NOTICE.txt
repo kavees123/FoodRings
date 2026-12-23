@@ -1,0 +1,25 @@
+FoodRings local photo recognition
+
+Google AIY Food V1, version 1
+https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-food-v1/1
+Google, Apache License 2.0
+The model weights are unchanged. The English label table is extracted verbatim
+from the model. The classifier covers 2,023 prepared dishes and has an additional
+background class. FoodRings groups some style-specific predictions for display.
+
+MediaPipe EfficientNet-Lite0 INT8, version 1
+https://storage.googleapis.com/mediapipe-models/image_classifier/efficientnet_lite0/int8/1/efficientnet_lite0.tflite
+MediaPipe, Apache License 2.0
+The model weights are unchanged. The English labels are extracted verbatim.
+FoodRings uses selected labels to recognise common fruits and vegetables,
+generic foods, and some photos that appear to show an unrelated subject.
+
+Google LiteRT 1.4.1
+https://github.com/google-ai-edge/LiteRT
+The Android runtime, its Java API, and arm64 native library are distributed
+under the Apache License 2.0. See LICENSE.txt for included notices.
+
+The models suggest a dish name only. They do not measure weight, identify
+all ingredients or allergens, or determine whether something is safe to eat.
+Nutrient values, if found, come from a separate food entry. Review the match
+and adjust the serving before saving.

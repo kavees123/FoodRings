@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qa_title">Quick Actions</string>
+    <string name="qa_description">Ask about a meal, paste nutrition, take a photo, open saved meals or add water.</string>
+    <string name="qa_ask">Ask AI</string>
+    <string name="qa_paste">Paste</string>
+    <string name="qa_photo">Photo</string>
+    <string name="qa_saved">Saved</string>
+    <string name="qa_water">Water</string>
+    <style name="QuickAction">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/qa_touch</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+    <style name="QuickIcon">
+        <item name="android:layout_width">30dp</item>
+        <item name="android:layout_height">30dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+    <style name="QuickLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">14dp</item>
+        <item name="android:layout_marginTop">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">#F4FFF8</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">9dp</item>
+        <item name="android:autoSizeMaxTextSize">12dp</item>
+        <item name="android:autoSizeStepGranularity">0.5dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+</resources>

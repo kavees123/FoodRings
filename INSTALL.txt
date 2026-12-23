@@ -1,0 +1,48 @@
+FoodRings 1.8.2 — public source edition
+
+This download is a repository for developers, not an Android installer.
+Extract it into an empty directory. Open the FoodRings folder in your IDE.
+
+1. Use a Linux development environment with Python 3.10+, a full JDK 17
+   or 21, Android SDK Platform 35 and Build Tools 35.0.0. Install Bash and zip.
+2. Set ANDROID_HOME, or set ANDROID_JAR and BUILD_TOOLS directly.
+3. Run one of these commands from the FoodRings directory:
+
+   python3 tools/public/prepare_assets.py --fetch
+
+   python3 tools/public/prepare_assets.py --from-archive /path/to/FoodRings-1.8.2-source.zip
+
+   For manual downloads, use the public source URLs and filenames listed
+   in tools/public/assets.json, then run:
+   python3 tools/public/prepare_assets.py --downloads /path/to/downloads
+
+   The helper verifies exact component SHA-256 hashes before installation.
+   It does not import arbitrary files from your earlier ZIP.
+4. Consult README.md for creating a local signing key OUTSIDE the repo.
+   Export FR_KEYSTORE and FR_PASS only in your local terminal. Run
+   bash build.sh
+   When finished, unset FR_PASS.
+5. The result is in out/, which is ignored by Git. Test the APK on an
+   emulator or separate test phone. A different certificate cannot
+   update an app signed with the original FoodRings personal key. Keep
+   your installed app and existing data intact.
+
+Optional: rebuild Qwen using tools/qwen/README.md or restore the existing
+native library from the original private release ZIP. It is not stored in
+the public repository. The chat model is a separate on-device download.
+
+Optional private menus: from your original source ZIP run the restore
+command in README.md with --private-menus. Use FOODRINGS_LOCAL_MENUS=1
+when building locally. The overlay is ignored and must stay private
+until redistribution rights are established. No private menu data are
+required for the default public build.
+
+Upload the contents of FoodRings (including hidden .gitignore and .github)
+to an empty repository. Never upload the original private archive, any
+keystore or real data. Run python3 tools/public/check_tree.py and inspect
+git status and staged files before your first commit. Keep secret
+scanning and push protection enabled.
+
+The public package was reviewed for common credentials, private data,
+bundled binary files and unsafe paths. This is a limited source review,
+not a comprehensive security, dependency or legal certification.

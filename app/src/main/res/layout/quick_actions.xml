@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/qa_panel" android:orientation="horizontal"
+    android:paddingHorizontal="5dp">
+    <LinearLayout android:id="@+id/qa_ask" style="@style/QuickAction"
+        android:contentDescription="@string/qa_ask">
+        <ImageView style="@style/QuickIcon" android:src="@drawable/qa_ask"/>
+        <TextView style="@style/QuickLabel" android:text="@string/qa_ask"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/qa_paste" style="@style/QuickAction"
+        android:contentDescription="@string/qa_paste">
+        <ImageView style="@style/QuickIcon" android:src="@drawable/qa_paste"/>
+        <TextView style="@style/QuickLabel" android:text="@string/qa_paste"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/qa_photo" style="@style/QuickAction"
+        android:contentDescription="@string/qa_photo">
+        <ImageView style="@style/QuickIcon" android:src="@drawable/qa_photo"/>
+        <TextView style="@style/QuickLabel" android:text="@string/qa_photo"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/qa_saved" style="@style/QuickAction"
+        android:contentDescription="@string/qa_saved">
+        <ImageView style="@style/QuickIcon" android:src="@drawable/qa_saved"/>
+        <TextView style="@style/QuickLabel" android:text="@string/qa_saved"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/qa_water" style="@style/QuickAction"
+        android:contentDescription="@string/qa_water">
+        <ImageView style="@style/QuickIcon" android:src="@drawable/qa_water"/>
+        <TextView style="@style/QuickLabel" android:text="@string/qa_water"/>
+    </LinearLayout>
+</LinearLayout>

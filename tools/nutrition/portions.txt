@@ -1,0 +1,96 @@
+# Food ID|grams|portion|display|aliases
+2707154|50|1 egg|Boiled egg|egg|eggs|hard boiled egg|boiled eggs
+2708408|158|1 cup|Cooked white rice|rice|white rice|cooked rice|basmati rice|steamed rice|jasmine rice
+2705968|120|1 breast|Grilled chicken breast, skinless|chicken|chicken breast|grilled chicken|grilled chicken breast
+2705424|175|175 g|Plain Greek yogurt, nonfat|greek yogurt|greek yoghurt|nonfat greek yogurt|plain greek yogurt|0% greek yogurt
+502447|30|1 scoop|Whey protein powder (generic)|protein powder|whey|whey protein|nutter butter protein|whey protein powder|protein|protein scoop|nutter butter protein powder
+2705419|170|1 container|Plain low-fat yogurt|yogurt|yoghurt|plain yogurt|dahi|curd
+2705386|244|1 cup|2% milk|milk|milk 2|milk 2%
+2709224|126|1 banana|Banana|medium banana
+2707599|25|1 slice|White toast|toast|toasted bread
+2707537|16|1 tbsp|Peanut butter|smooth peanut butter
+2709645|155|1 cup|Cooked broccoli|broccoli|steamed broccoli
+2706538|196|1 cup|Chicken biryani|biryani|biriyani|chicken biriyani|briyani
+2706437|240|1 cup|Chicken curry|curry chicken|curry
+2707713|40|1 medium roti|Roti|chapati|chapatti|chappatti|phulka|rotti
+2707715|70|1 paratha|Paratha|parotta
+2708730|100|1 samosa|Samosa|samosas
+2708347|80|1 medium dosa|Dosa|dosai
+2707613|177|1 naan|Naan|naan bread
+2707425|180|1 cup|Cooked lentils|lentils
+2707431|200|200 g|Lentil curry|dal|dahl|dhal|daal
+2707416|180|1 cup|Cooked chickpeas|chickpeas|garbanzo beans
+2705740|123|1/2 cup|Paneer|indian cheese
+2708616|86|1 slice|Cheese pizza, medium crust|pizza|cheese pizza|neapolitan pizza|margherita pizza|pizza slice|pizza margherita
+2708640|88|1 slice|Pepperoni pizza|pizza pepperoni
+2708952|198|1 cup|Fried rice|rice fried
+2708953|198|1 cup|Chicken fried rice|fried rice with chicken
+2706920|145|1 burger|Hamburger|burger
+2709456|100|100 g|French fries|fries
+2708357|140|1 cup|Cooked pasta|spaghetti|pasta|noodles|plain spaghetti
+2705630|120|1 scoop|Vanilla ice cream|ice cream|icecream
+2707180|155|1 egg|Eggs Benedict|egg benedict
+2705973|175|1 breast|Fried chicken|fried chicken breast
+2708304|50|1 medium pancake|Pancake|pancakes
+2707158|55|1 egg|Fried egg|sunny side up|sunny side up egg
+2707205|50|1 egg|Scrambled egg, no added fat|scrambled egg|omelette|omelet
+2707170|33|1 egg white|Egg white|egg whites
+2706286|140|1 fillet|Baked salmon|salmon|grilled salmon
+2708414|195|1 cup|Brown rice|cooked brown rice
+2708381|240|1 cup|Oatmeal with water|oatmeal|porridge|cooked oats
+2708489|40|1/2 cup|Rolled oats, dry|oats|rolled oats|raw oats
+2707598|28|1 slice|White bread|bread
+2707709|36|1 slice|Whole wheat bread|wholemeal bread|brown bread
+2707710|33|1 slice|Whole wheat toast|brown toast
+2705409|244|1 cup|Unsweetened almond milk|almond milk
+2705385|244|1 cup|Whole milk|full fat milk
+2705388|244|1 cup|Skim milk|skimmed milk
+2705423|175|175 g|Low-fat Greek yogurt|low fat greek yoghurt
+2705422|175|175 g|Whole milk Greek yogurt|full fat greek yogurt
+2709215|200|1 medium apple|Apple|medium apple
+2709223|150|1 fruit|Avocado|avocado flesh
+2710186|14|1 tbsp|Olive oil|extra virgin olive oil
+2710155|14|1 tbsp|Butter|butter stick
+2710375|240|1 cup|Black coffee|coffee
+2710488|240|1 cup|Black tea|tea
+2707955|14|1 cookie|Peanut butter sandwich cookie (generic)|Nutter Butter|nutter butter cookie
+501999|195|1 serving|Poutine|poutine canada
+3418|100|100 g|Firm tofu|tofu
+2708959|30|1 piece|Sushi|sushi roll piece
+2707486|28|28 g|Almonds|almond
+2709237|100|100 g|Grapes|grape
+2709275|100|100 g|Blueberries|blueberry
+2709283|100|100 g|Strawberries|strawberry
+2709171|154|1 fruit|Orange|orange fruit
+2710707|240|1 cup|Tap water|water
+2707402|30|2 tbsp|Hummus|hummous
+2709660|60|1 carrot|Raw carrot|carrot
+2709784|100|100 g|Raw cucumber|cucumber
+2709795|110|1 medium onion|Raw onion|onion
+2705709|21|1 slice|Cheddar cheese|cheese|cheddar
+2705824|160|1 steak|Beef steak|steak|steaks
+2705854|125|1 cup|Ground beef|beef mince|minced beef
+2705887|8|1 slice|Cooked pork bacon|bacon|bacon strip
+2706057|35|1 wing|Baked chicken wing|chicken wing|roasted chicken wing
+2706092|16|1 nugget|Chicken nugget|nugget
+2706311|115|1 can|Canned tuna|tuna|tuna fish
+2706360|10|1 shrimp|Shrimp|prawn|shrimps
+2706810|180|2 cups|Chicken garden salad, no dressing|chicken salad
+2706888|165|1 cheeseburger|Cheeseburger|cheese burger
+2707000|140|1 sandwich|Chicken fillet sandwich|chicken sandwich|chicken burger
+2707408|17|1 patty|Falafel|falafel ball
+2707616|57|1 medium pita|Pita bread|pita
+2707684|105|1 regular bagel|Plain bagel|bagel
+2708534|220|1 burrito|Burrito|burritos
+2709288|150|1 cup|Fresh fruit salad|fruit salad|mixed fruit
+2709591|158|2 cups|Caesar salad, no dressing|caesar salad
+2709822|146|2 cups|Garden salad, no dressing|salad|garden salad|green salad|side salad
+2709699|150|1 potato|Baked sweet potato|sweet potato
+2709383|173|1 potato|Baked potato|potato
+2707361|170|1 cup|Cooked black beans|black beans
+2705387|244|1 cup|1% milk|low fat milk
+2710378|30|1 shot|Espresso|espresso shot
+2710386|360|1 latte|Coffee latte|latte|caffe latte
+2710067|240|1 cup|Vegetable curry|veg curry
+2705801|100|1 sandwich|Grilled cheese sandwich|grilled cheese
+2707554|100|1 sandwich|Peanut butter and jelly sandwich|pbj|peanut butter jelly

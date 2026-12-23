@@ -1,0 +1,61 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.foodrings.ai" android:versionCode="10802" android:versionName="1.8.2">
+ <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.WAKE_LOCK"/>
+ <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+ <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+ <uses-feature android:name="android.hardware.camera.any" android:required="false"/>
+ <queries>
+  <intent><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/></intent>
+  <intent><action android:name="android.speech.RecognitionService"/></intent>
+ </queries>
+ <application android:label="FoodRings AI" android:icon="@drawable/fr_launcher" android:allowBackup="false" android:fullBackupContent="false" android:extractNativeLibs="true" android:usesCleartextTraffic="false" android:theme="@style/FoodTheme" android:enableOnBackInvokedCallback="false">
+ <activity android:name="app.foodrings.local.MainActivity" android:exported="true" android:configChanges="keyboardHidden|orientation|screenSize|uiMode|smallestScreenSize|screenLayout" android:windowSoftInputMode="adjustResize">
+  <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/></intent-filter>
+  <intent-filter>
+   <action android:name="android.intent.action.SEND"/>
+   <category android:name="android.intent.category.DEFAULT"/>
+   <data android:mimeType="text/plain"/>
+   <data android:mimeType="image/*"/>
+  </intent-filter>
+ </activity>
+ <service android:name="app.foodrings.local.ScanService" android:exported="false" android:foregroundServiceType="shortService"/>
+ <provider android:name="app.foodrings.local.Capture" android:authorities="app.foodrings.ai.capture" android:exported="false" android:grantUriPermissions="true"/>
+ <receiver android:name="app.foodrings.local.JournalCleanup" android:exported="false">
+  <intent-filter>
+   <action android:name="android.intent.action.BOOT_COMPLETED"/>
+   <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+   <action android:name="android.intent.action.DATE_CHANGED"/>
+   <action android:name="android.intent.action.TIME_SET"/>
+   <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+  </intent-filter>
+ </receiver>
+ <receiver android:name="app.foodrings.local.MealReminders" android:exported="false">
+  <intent-filter>
+   <action android:name="android.intent.action.BOOT_COMPLETED"/>
+   <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+   <action android:name="android.intent.action.DATE_CHANGED"/>
+   <action android:name="android.intent.action.TIME_SET"/>
+   <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+  </intent-filter>
+ </receiver>
+ <receiver android:name="app.foodrings.local.FoodWidget" android:exported="false" android:label="FoodRings AI">
+ <intent-filter>
+  <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.CONFIGURATION_CHANGED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/><action android:name="android.intent.action.BOOT_COMPLETED"/>
+ </intent-filter>
+ <meta-data android:name="android.appwidget.provider" android:resource="@xml/food_widget"/>
+ </receiver>
+ <receiver android:name="app.foodrings.local.QuickActionsWidget" android:exported="false" android:label="@string/qa_title">
+  <intent-filter>
+   <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+   <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+   <action android:name="android.intent.action.BOOT_COMPLETED"/>
+  </intent-filter>
+  <meta-data android:name="android.appwidget.provider" android:resource="@xml/quick_actions"/>
+ </receiver>
+ </application>
+</manifest>

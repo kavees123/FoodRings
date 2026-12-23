@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:minResizeWidth="172dp"
+    android:minResizeHeight="48dp"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/food_widget_preview"
+    android:initialKeyguardLayout="@layout/food_widget_preview"
+    android:previewImage="@drawable/food_widget_orbit"
+    android:previewLayout="@layout/food_widget_gallery"
+    android:description="@string/fr_widget_description"
+    android:configure="app.foodrings.local.MainActivity"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen|keyguard"
+    android:widgetFeatures="reconfigurable|configuration_optional" />
